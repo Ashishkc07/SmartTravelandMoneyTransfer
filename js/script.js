@@ -2,7 +2,7 @@
 (() => {
   'use strict';
 
-  const WHATSAPP_NUMBER = '351920050017';
+  const WHATSAPP_NUMBER = '351920100670';
   const menuButton = document.getElementById('menuBtn');
   const navigation = document.getElementById('navLinks');
   const enquiryForm = document.getElementById('enquiryForm');
